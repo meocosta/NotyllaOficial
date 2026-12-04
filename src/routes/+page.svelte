@@ -5,5 +5,5 @@
 
 <main>
 	<h1>Notylla</h1>
-	<p>O projeto está pronto para começar.</p>
+	<p>em desenvolvimento</p>
 </main>
